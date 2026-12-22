@@ -3,7 +3,7 @@
 ## Bug 1: App did not start
 - File: src/models/ServiceRequest.js
 - Why it happened: A comma was missing after the `priority` field, which caused a syntax error.
-- Fix: Added the comma.
+- Fix:I added the comma so that the app could start.
 
 ## Bug 2: Students could use admin routes
 - File: src/middleware/auth.js
